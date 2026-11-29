@@ -34,6 +34,8 @@ body {
     display: flex;
     justify-content: center;
     gap: 150px;
+    flex-wrap: wrap;
+    row-gap: 10px;
 }
 
 nav {
@@ -125,4 +127,133 @@ ul {
 
 .important {
     font-weight: bold;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr) 220px;
+    grid-template-areas:
+        "header header header"
+        "left   main   right"
+        "footer footer footer";
+    column-gap: 15px;
+}
+
+header  { 
+    grid-area: header; 
+}
+
+main { 
+    grid-area: main; 
+}
+
+.side.left  { 
+    grid-area: left; 
+}
+
+.side.right { 
+    grid-area: right;
+}
+
+footer { 
+    grid-area: footer; 
+}
+
+body.home {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+}
+
+.side {
+    margin-top: 0;
+    align-self: start;
+}
+
+.with-aside {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    column-gap: 20px;
+    align-items: start;
+}
+
+.about-layout > * {
+    grid-column: 1 / -1;   
+}
+
+.about-layout > #me {
+    grid-column: 1;       
+}
+
+.about-layout > .bio {
+    grid-column: 2;       
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px 20px;
+}
+
+.hobby {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+@media (max-width: 1100px) {
+    body {
+        grid-template-columns: 200px minmax(0, 1fr);
+        grid-template-areas:
+            "header header"
+            "left   main"
+            "right  main"
+            "footer footer";
+    }
+
+    .side.left {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 700px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "main"
+            "left"
+            "right"
+            "footer";
+    }
+
+    .side {
+        margin-top: 15px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-layout > .bio {
+        grid-column: 1;
+    }
+
+    .hobby {
+        flex-direction: column;
+    }
 }

@@ -22,12 +22,12 @@
         </nav>
     </header>
 
-    <main>
+    <main class="about-layout">
 
         <h1>Обо мне</h1>
         <p>Моя фотография</p>
         <img src="images/me.jpg" alt="Моя фотография" width="200" height="200" id="me">
-        <section>
+        <section class="bio" id="bio">
             <h2>Биография</h2>
 
             <article>
@@ -46,7 +46,7 @@
         <section id="skills">
             <h2>Навыки</h2>
 
-            <ol>
+            <ol class="cards">
 
                 <li>
                     <section>
@@ -78,11 +78,21 @@
 
             </ol>
         </section>
-
-        <footer>
-            <hr />
-            <p>@ Згонников Иван Андреевич</p>
-        </footer>
     </main>
+
+    <aside class="side left">
+        <p>На странице:</p>
+        <p><a href="#bio">Биография</a></p>
+        <p><a href="#skills">Навыки</a></p>
+    </aside>
+
+    <aside class="side right">
+        <p>Сейчас изучаю HTML, CSS и JavaScript.</p>
+    </aside>
+
+    <footer>
+        <hr />
+        <p>@ Згонников Иван Андреевич</p>
+    </footer>
 </body>
 </html>
