@@ -30,7 +30,7 @@ body {
 }
 
 .nav-links {
-    font-size: 45px;
+    font-size: 2.8125rem;
     display: flex;
     justify-content: center;
     gap: 150px;
@@ -147,11 +147,11 @@ main {
     grid-area: main; 
 }
 
-.side.left  { 
-    grid-area: left; 
+.side-left  {
+    grid-area: left;
 }
 
-.side.right { 
+.side-right {
     grid-area: right;
 }
 
@@ -167,7 +167,8 @@ body.home {
         "footer";
 }
 
-.side {
+.side-left,
+.side-right {
     margin-top: 0;
     align-self: start;
 }
@@ -209,9 +210,80 @@ body.home {
     gap: 20px;
 }
 
-@media (max-width: 1100px) {
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.img-friends, #me, .hobby img {
+    aspect-ratio: 1 / 1;
+}
+
+figure img {
+    aspect-ratio: 2 / 1;
+}
+
+.menu-toggle, .songs-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    font-size: 2.5rem;
+    cursor: pointer;
+}
+
+.songs-icon {
+    display: block;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.songs-icon:hover {
+    color: #D48C46;
+}
+
+.songs-list {
+    display: none;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 1rem;
+}
+
+.songs-toggle:checked ~ .songs-list {
+    display: grid;
+}
+
+.table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 30rem;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #637a6a;
+    text-align: left;
+}
+
+th {
+    background-color: #18221D;
+    color: var(--primary-color-text);
+}
+
+td {
+    color: #93A398;
+}
+
+@media (max-width: 1023px) {
     body {
-        grid-template-columns: 200px minmax(0, 1fr);
+        grid-template-columns: 25% minmax(0, 1fr);
         grid-template-areas:
             "header header"
             "left   main"
@@ -219,30 +291,61 @@ body.home {
             "footer footer";
     }
 
-    .side.left {
+    .side-left {
         margin-bottom: 15px;
     }
-}
 
-@media (max-width: 700px) {
-    body {
-        grid-template-columns: 1fr;
-        grid-template-areas:
-            "header"
-            "main"
-            "left"
-            "right"
-            "footer";
-    }
-
-    .side {
-        margin-top: 15px;
+    .menu-icon {
+        display: block;
     }
 
     .nav-links {
+        display: none;
         flex-direction: column;
         align-items: center;
-        gap: 10px;
+        gap: 0.625rem;
+        margin-top: 1rem;
+    }
+
+    .menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+}
+
+@media (max-width: 767px) {
+    body {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "header"
+            "main"
+            "footer";
+        margin: 0.5rem;
+        font-size: 0.875rem;
+    }
+
+    nav {
+        padding: 1.25rem;
+    }
+
+    .nav-links {
+        font-size: 2rem;
+    }
+
+    main {
+        padding: 0.75rem;
+    }
+
+    section {
+        padding: 0.75rem;
+    }
+
+    article {
+        padding: 0.625rem;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        padding-left: 1.25rem;
     }
 
     .about-layout {
@@ -255,5 +358,18 @@ body.home {
 
     .hobby {
         flex-direction: column;
+    }
+
+    .hobby dd {
+        order: -1;
+        margin-left: 0;
+    }
+
+    .side-right {
+        display: none;
+    }
+
+    .side-left {
+        display: none;
     }
 }

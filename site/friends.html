@@ -12,6 +12,8 @@
 <body>
     <header>
         <nav>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
             <div class="nav-links">
                 <a class="index" href="index.html">Главная</a>
                 <a class="about" href="about.html">Обо мне</a>
@@ -57,13 +59,38 @@
             </article>
         </section>
 
+        <section id="songs">
+            <input type="checkbox" id="songs-toggle" class="songs-toggle">
+            <label for="songs-toggle" class="songs-icon">☰ Мои любимые песни</label>
+
+            <div class="songs-list">
+                <article>
+                    <h3>Bjork</h3>
+                    <ul>
+                        <li>Pluto</li>
+                        <li>Fossora</li>
+                        <li>Mouth Cradle</li>
+                    </ul>
+                </article>
+
+                <article>
+                    <h3>Mitski</h3>
+                    <ul>
+                        <li>Brand New City</li>
+                        <li>Pearl Diver</li>
+                        <li>Crack Baby</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
     </main>
 
-    <aside class="side left">
+    <aside class="side-left">
         <p> Друзей на странице: 3.</p>
     </aside>
 
-    <aside class="side right">
+    <aside class="side-right">
         <p> На странице представлены изображения моих друзей.</p>
     </aside>
 

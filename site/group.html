@@ -12,6 +12,8 @@
 <body>
     <header>
         <nav>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-icon">☰</label>
             <div class="nav-links">
                 <a class="index" href="index.html">Главная</a>
                 <a class="about" href="about.html">Обо мне</a>
@@ -36,14 +38,26 @@
                 </figure>
                 <p>  Список студентов нашей группы. </p>
 
-                <ul class="cards">
-                    <li>Антонова Анна Сергеевна</li>
-                    <li>Антонюк Леонид Владиславович</li>
-                    <li>Бабаян Артём Артемович</li>
-                    <li>Бахов Тамерлан Алимович</li>
-                    <li>Бирюков Егор Александрович</li>
-                    <li>Буров Иван Васильевич</li>
-                </ul>
+                <div class="table-wrap">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>№</th>
+                                <th>Фамилия</th>
+                                <th>Имя</th>
+                                <th>Отчество</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>1</td><td>Антонова</td><td>Анна</td><td>Сергеевна</td></tr>
+                            <tr><td>2</td><td>Антонюк</td><td>Леонид</td><td>Владиславович</td></tr>
+                            <tr><td>3</td><td>Бабаян</td><td>Артём</td><td>Артемович</td></tr>
+                            <tr><td>4</td><td>Бахов</td><td>Тамерлан</td><td>Алимович</td></tr>
+                            <tr><td>5</td><td>Бирюков</td><td>Егор</td><td>Александрович</td></tr>
+                            <tr><td>6</td><td>Буров</td><td>Иван</td><td>Васильевич</td></tr>
+                        </tbody>
+                    </table>
+                </div>
 
                 <p> Подробнее обо мне можно узнать на странице <a href="about.html">«Обо мне»</a>.</p>
 
@@ -52,11 +66,11 @@
 
     </main>
 
-    <aside class="side left">
+    <aside class="side-left">
         <p> Студентов в списке: 6.</p>
     </aside>
 
-    <aside class="side right">
+    <aside class="side-right">
         <p> Это список студентов группы ПИЖ-б-о-26-1. </p>
     </aside>
 
