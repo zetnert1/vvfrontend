@@ -28,7 +28,7 @@
 
         <h1>Группа</h1>
 
-        <section>
+        <section id="students">
             <h2>ПИЖ-б-о-26-1</h2>
 
             <article>
@@ -40,12 +40,13 @@
 
                 <div class="table-wrap">
                     <table>
+                        <caption>Список студентов</caption>
                         <thead>
                             <tr>
-                                <th>№</th>
-                                <th>Фамилия</th>
-                                <th>Имя</th>
-                                <th>Отчество</th>
+                                <th scope="col">№</th>
+                                <th scope="col">Фамилия</th>
+                                <th scope="col">Имя</th>
+                                <th scope="col">Отчество</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -56,6 +57,9 @@
                             <tr><td>5</td><td>Бирюков</td><td>Егор</td><td>Александрович</td></tr>
                             <tr><td>6</td><td>Буров</td><td>Иван</td><td>Васильевич</td></tr>
                         </tbody>
+                        <tfoot>
+                            <tr><td colspan="3">Всего студентов:</td><td>6</td></tr>
+                        </tfoot>
                     </table>
                 </div>
 
@@ -64,10 +68,93 @@
             </article>
         </section>
 
+        <section id="registration">
+            <h2>Регистрация</h2>
+
+            <article>
+
+                <p> Чтобы попасть в список группы, заполните форму регистрации.</p>
+
+                <form action="#" method="post" enctype="multipart/form-data">
+                    <fieldset>
+                        <legend>Личные данные</legend>
+
+                        <div class="form-grid">
+                            <div>
+                                <label for="reg-name">Имя:</label>
+                                <input type="text" id="reg-name" name="name" placeholder="Иван" pattern="[А-Яа-яЁё]{2,}" title="Только русские буквы, не менее 2 символов" required>
+                            </div>
+                            <div>
+                                <label for="reg-surname">Фамилия:</label>
+                                <input type="text" id="reg-surname" name="surname" placeholder="Иванов" pattern="[А-Яа-яЁё]{2,}" title="Только русские буквы, не менее 2 символов" required>
+                            </div>
+                            <div>
+                                <label for="reg-birthday">Дата рождения:</label>
+                                <input type="date" id="reg-birthday" name="birthday" min="1950-01-01" max="2012-12-31" required>
+                            </div>
+                            <div>
+                                <label for="reg-country">Страна:</label>
+                                <select id="reg-country" name="country" required>
+                                    <option value="" disabled selected>Выберите страну</option>
+                                    <optgroup label="СНГ">
+                                        <option value="ru">Россия</option>
+                                        <option value="by">Беларусь</option>
+                                        <option value="kz">Казахстан</option>
+                                        <option value="am">Армения</option>
+                                    </optgroup>
+                                    <optgroup label="Другие">
+                                        <option value="other">Другая страна</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                        </div>
+
+                        <fieldset class="radio-group">
+                            <legend>Пол:</legend>
+                            <label class="check"><input type="radio" name="gender" value="male" required> Мужской</label>
+                            <label class="check"><input type="radio" name="gender" value="female"> Женский</label>
+                        </fieldset>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Аккаунт</legend>
+
+                        <div class="form-grid">
+                            <div>
+                                <label for="reg-password">Пароль:</label>
+                                <input type="password" id="reg-password" name="password" placeholder="Не менее 8 символов" minlength="8" required>
+                            </div>
+                            <div>
+                                <label for="reg-password2">Подтверждение пароля:</label>
+                                <input type="password" id="reg-password2" name="password2" placeholder="Повторите пароль" minlength="8" required>
+                            </div>
+                        </div>
+
+                        <label for="reg-photo">Фотография:</label>
+                        <input type="file" id="reg-photo" name="photo" accept="image/*">
+
+                        <label class="check">
+                            <input type="checkbox" name="agree" required>
+                            Я согласен с правилами и обработкой персональных данных
+                        </label>
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <button type="submit">Зарегистрироваться</button>
+                        <button type="reset">Очистить</button>
+                    </div>
+                </form>
+
+            </article>
+        </section>
+
     </main>
 
     <aside class="side-left">
         <p> Студентов в списке: 6.</p>
+        <p>На странице:</p>
+        <p><a href="#students">Студенты</a></p>
+        <p><a href="#registration">Регистрация</a></p>
     </aside>
 
     <aside class="side-right">

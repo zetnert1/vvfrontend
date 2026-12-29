@@ -41,6 +41,69 @@
             </section>
         </article>
 
+        <section id="subscribe">
+            <h2>Подписка на новости</h2>
+
+            <article>
+
+                <p> Оставьте свой email, чтобы получать новости сайта.</p>
+
+                <form class="subscribe" action="#" method="post">
+                    <label for="subscribe-email">Email:</label>
+                    <input type="email" id="subscribe-email" name="email" placeholder="example@mail.ru" required>
+                    <button type="submit">Подписаться</button>
+                </form>
+
+            </article>
+        </section>
+
+        <section id="contacts">
+            <h2>Контакты</h2>
+
+            <article>
+
+                <p> Если у вас есть вопросы или предложения, напишите мне через форму обратной связи.</p>
+
+                <form action="#" method="post">
+                    <fieldset>
+                        <legend>Ваши данные</legend>
+
+                        <div class="form-grid">
+                            <div>
+                                <label for="feedback-name">Имя:</label>
+                                <input type="text" id="feedback-name" name="name" placeholder="Иван" minlength="2" maxlength="50" required>
+                            </div>
+                            <div>
+                                <label for="feedback-email">Email:</label>
+                                <input type="email" id="feedback-email" name="email" placeholder="example@mail.ru" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Сообщение</legend>
+
+                        <label for="feedback-subject">Тема:</label>
+                        <input type="text" id="feedback-subject" name="subject" placeholder="Тема сообщения" minlength="3" maxlength="100" required>
+
+                        <label for="feedback-message">Текст сообщения:</label>
+                        <textarea id="feedback-message" name="message" rows="5" placeholder="Введите сообщение..." minlength="10" maxlength="1000" required></textarea>
+
+                        <label class="check">
+                            <input type="checkbox" name="agree" required>
+                            Я согласен на обработку персональных данных
+                        </label>
+                    </fieldset>
+
+                    <div class="form-buttons">
+                        <button type="submit">Отправить</button>
+                        <button type="reset">Очистить</button>
+                    </div>
+                </form>
+
+            </article>
+        </section>
+
         <aside>
             <p>
                 Ссылка на социальные сети:
