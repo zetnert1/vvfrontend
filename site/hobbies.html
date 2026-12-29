@@ -124,6 +124,37 @@
 
             </article>
         </section>
+        <hr />
+        <section id="gallery">
+            <h2>Галерея</h2>
+
+            <article>
+
+                <img src="images/plants.jpg" alt="Растения" width="480" height="270" id="gallery-main">
+
+                <div class="gallery-thumbs">
+                    <img src="images/plants.jpg" alt="Растения" width="80" height="80">
+                    <img src="images/fish.gif" alt="Рыбки" width="80" height="80">
+                    <img src="images/nav2.jpg" alt="Цветы" width="80" height="80">
+                    <img src="images/nav3.jpg" alt="Пруд с кувшинками" width="80" height="80">
+                </div>
+
+            </article>
+        </section>
+        <hr />
+        <section id="todo">
+            <h2>Список дел</h2>
+
+            <article>
+
+                <label for="todo-input">Новая задача:</label>
+                <input type="text" id="todo-input" placeholder="Например, полить спатифиллум">
+                <button type="button" id="todo-add">Добавить</button>
+
+                <ul id="todo-list" class="todo-list"></ul>
+
+            </article>
+        </section>
 
     </main>
 
@@ -132,6 +163,8 @@
         <p><a href="#plants">Цветоводство</a></p>
         <p><a href="#aqua">Аквариумистика</a></p>
         <p><a href="#flowers-table">Любимые цветы</a></p>
+        <p><a href="#gallery">Галерея</a></p>
+        <p><a href="#todo">Список дел</a></p>
     </aside>
 
     <aside class="side-right">
@@ -141,7 +174,10 @@
     <footer>
         <hr />
         <p>@ Згонников Иван Андреевич</p>
+        <p id="clock"></p>
+        <button type="button" id="theme-button">Светлая тема</button>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

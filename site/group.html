@@ -38,8 +38,11 @@
                 </figure>
                 <p>  Список студентов нашей группы. </p>
 
+                <label for="student-search">Поиск по фамилии:</label>
+                <input type="text" id="student-search" placeholder="Введите фамилию">
+
                 <div class="table-wrap">
-                    <table>
+                    <table id="students-table">
                         <caption>Список студентов</caption>
                         <thead>
                             <tr>
@@ -64,6 +67,37 @@
                 </div>
 
                 <p> Подробнее обо мне можно узнать на странице <a href="about.html">«Обо мне»</a>.</p>
+
+            </article>
+        </section>
+
+        <section id="schedule">
+            <h2>Расписание</h2>
+
+            <article>
+
+                <button type="button" id="schedule-button">Показать расписание</button>
+
+                <div class="table-wrap hidden" id="schedule-table">
+                    <br />
+                    <table>
+                        <caption>Расписание занятий</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">День</th>
+                                <th scope="col">Время</th>
+                                <th scope="col">Предмет</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Понедельник</td><td>08:00 - 09:30</td><td>Основы фронтенд-разработки</td></tr>
+                            <tr><td>Вторник</td><td>09:40 - 11:10</td><td>Математика</td></tr>
+                            <tr><td>Среда</td><td>08:00 - 09:30</td><td>Программирование</td></tr>
+                            <tr><td>Четверг</td><td>11:30 - 13:00</td><td>История России</td></tr>
+                            <tr><td>Пятница</td><td>09:40 - 11:10</td><td>Физическая культура</td></tr>
+                        </tbody>
+                    </table>
+                </div>
 
             </article>
         </section>
@@ -154,6 +188,7 @@
         <p> Студентов в списке: 6.</p>
         <p>На странице:</p>
         <p><a href="#students">Студенты</a></p>
+        <p><a href="#schedule">Расписание</a></p>
         <p><a href="#registration">Регистрация</a></p>
     </aside>
 
@@ -164,7 +199,10 @@
     <footer>
         <hr />
         <p>@ Згонников Иван Андреевич</p>
+        <p id="clock"></p>
+        <button type="button" id="theme-button">Светлая тема</button>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

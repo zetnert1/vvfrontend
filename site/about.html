@@ -32,7 +32,9 @@
         <section class="bio" id="bio">
             <h2>Биография</h2>
 
-            <article>
+            <button type="button" id="bio-button">Показать подробности</button>
+
+            <article id="bio-details" class="hidden">
 
                 <p> Родился 9 декабря 2008 года в Армавире. В 2015 году пошёл в школу, где успешно прошёл полный курс обучения, окончив 9 классов в 2024 году и 11 классов в 2026 году.</p>
 
@@ -111,6 +113,22 @@
 
             </article>
         </section>
+
+        <section id="map-section">
+            <h2>Карта</h2>
+
+            <article>
+
+                <p> Кликните по карте, чтобы поставить метку.</p>
+
+                <div id="map" class="map">
+                    <div id="map-marker" class="map-marker hidden"></div>
+                </div>
+
+                <p id="map-coords"> Координаты метки: не выбраны</p>
+
+            </article>
+        </section>
     </main>
 
     <aside class="side-left">
@@ -118,6 +136,7 @@
         <p><a href="#bio">Биография</a></p>
         <p><a href="#skills">Навыки</a></p>
         <p><a href="#skills-table">Таблица навыков</a></p>
+        <p><a href="#map-section">Карта</a></p>
     </aside>
 
     <aside class="side-right">
@@ -127,6 +146,9 @@
     <footer>
         <hr />
         <p>@ Згонников Иван Андреевич</p>
+        <p id="clock"></p>
+        <button type="button" id="theme-button">Светлая тема</button>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>

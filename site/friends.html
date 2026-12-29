@@ -35,7 +35,7 @@
 
                 <p> Это мои друзья. Также можно посмотреть мои <a href="hobbies.html">увлечения</a>. </p>
 
-                <ul class="cards">
+                <ul class="cards" id="friends-list">
 
                     <li>
                         Lady Gaga
@@ -56,6 +56,28 @@
                         <img src="images/bjork.jpg" alt="Bjork" width="200" height="200" class="img-friends"/>
                     </li>
                 </ul>
+
+                <button type="button" id="add-friend-button">Добавить друга</button>
+
+                <div id="friend-form" class="hidden">
+                    <br />
+                    <label for="friend-name">Имя друга:</label>
+                    <input type="text" id="friend-name" placeholder="Введите имя">
+                    <button type="button" id="friend-confirm">Подтвердить</button>
+                </div>
+            </article>
+        </section>
+
+        <section id="slider">
+            <h2>Фото друзей</h2>
+
+            <article>
+
+                <img src="images/ladygaga.jpg" alt="Lady Gaga" width="200" height="200" id="slider-image" class="img-friends">
+                <br />
+                <button type="button" id="slider-prev">Назад</button>
+                <button type="button" id="slider-next">Вперёд</button>
+
             </article>
         </section>
 
@@ -87,7 +109,7 @@
     </main>
 
     <aside class="side-left">
-        <p> Друзей на странице: 3.</p>
+        <p> Друзей на странице: <span id="friends-count">3</span>.</p>
     </aside>
 
     <aside class="side-right">
@@ -97,7 +119,10 @@
     <footer>
         <hr />
         <p>@ Згонников Иван Андреевич</p>
+        <p id="clock"></p>
+        <button type="button" id="theme-button">Светлая тема</button>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
