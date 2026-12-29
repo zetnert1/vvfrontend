@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zetnert1.github.io/vvfrontend/sitemap.xml
